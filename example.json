@@ -1,0 +1,15 @@
+[
+  {
+    "operation": "read_sensor",
+    "request": {
+      "id": "demo"
+    },
+    "response": {
+      "value": 42
+    },
+    "source_ms": 100,
+    "start_ms": 110,
+    "end_ms": 120,
+    "sha256": "ec1bacae1888f6eb09df6e3ebe13cab4aee0bd1928ef7e73dbbad7dacafde3b5"
+  }
+]

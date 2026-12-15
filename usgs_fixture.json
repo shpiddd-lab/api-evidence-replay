@@ -1,0 +1,19 @@
+[
+  {
+    "operation": "count_earthquakes",
+    "request": {
+      "starttime": "2024-01-01",
+      "endtime": "2024-02-01",
+      "minmagnitude": 6,
+      "format": "geojson"
+    },
+    "response": {
+      "count": 12,
+      "maxAllowed": 20000
+    },
+    "source_ms": 1797284921079,
+    "start_ms": 1797284917765,
+    "end_ms": 1797284921079,
+    "sha256": "17b4b9ee8b789e9ad5cbce8fa1eab67a1f42ed13c19580ee5b60b31809ba3c02"
+  }
+]
